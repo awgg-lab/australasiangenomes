@@ -6,6 +6,7 @@ Download data through hyperlinks above or using the [AWS Command Line Interface]
 ```
 aws s3 cp --no-sign-request s3://threatenedspecies/Tachyglossus_aculeatus/echidnacruralglandtranscriptome_65percalign2026.fasta .
 aws s3 cp --no-sign-request s3://threatenedspecies/Tachyglossus_aculeatus/echidnaglobaltranscriptome_65percalign2026.fasta .
+aws s3 cp --no-sign-request s3://threatenedspecies/Tachyglossus_aculeatus/echidnaglobaltranscriptome_65percalign2026.gtf .
 aws s3 cp --no-sign-request s3://threatenedspecies/Tachyglossus_aculeatus/md5sum.txt .
 aws s3 cp --no-sign-request s3://threatenedspecies/Tachyglossus_aculeatus/README .
 aws s3 sync --no-sign-request s3://threatenedspecies/Tachyglossus_aculeatus/ .
