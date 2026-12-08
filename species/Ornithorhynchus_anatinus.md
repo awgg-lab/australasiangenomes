@@ -6,6 +6,7 @@ Download data through hyperlinks above or using the [AWS Command Line Interface]
 ```
 aws s3 cp --no-sign-request s3://threatenedspecies/Ornithorhynchus_anatinus/platypuscruralglandtranscriptome_65percalign2026.fasta .
 aws s3 cp --no-sign-request s3://threatenedspecies/Ornithorhynchus_anatinus/platypusglobaltranscriptome_65percalign2026.fasta .
+aws s3 cp --no-sign-request s3://threatenedspecies/Ornithorhynchus_anatinus/platypusglobaltranscriptome_65percalign2026.gtf .
 aws s3 cp --no-sign-request s3://threatenedspecies/Ornithorhynchus_anatinus/md5sum.txt .
 aws s3 cp --no-sign-request s3://threatenedspecies/Ornithorhynchus_anatinus/README_2026 .
 aws s3 sync --no-sign-request s3://threatenedspecies/Ornithorhynchus_anatinus/ .
